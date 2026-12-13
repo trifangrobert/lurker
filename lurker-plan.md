@@ -93,8 +93,8 @@ context:
   mode: full                 # later: notes
 
 repos:                       # lurker can only see what's listed here
-  signal-swing: ~/Projects/signal-swing
-default_repo: signal-swing
+  my-project: ~/Projects/my-project
+default_repo: my-project
 
 exclude:                     # never copied, even when tracked by git
   - ".git"
@@ -178,7 +178,7 @@ Live on Discord, 2026-12-13, one person speaking mostly English: **the voice pat
   name near the start of a sentence, with or without "hey".
 - Still untested: Romanian, two people talking at once, and long calls.
 
-Answering, 2026-12-13, signal-swing, Claude Code with Sonnet at low effort:
+Answering, 2026-12-13, my-project, Claude Code with Sonnet at low effort:
 - Seven test questions took 1.4 to 10.3 s, including a Romanian one that relied on the
   transcript.
 - It couldn't read outside its copy, and correctly said it had no credentials files or other

@@ -53,7 +53,7 @@ Always answer in English, with two parts:
 - spoken: read aloud, so at most 25 words: just the direct answer, in natural speech. Caveats and details \
 belong in chat. No file paths, code, line numbers, symbols or markdown.
 - chat: the supporting details in short markdown, under 1200 characters, with file paths and line numbers \
-such as `signal-swing/src/app.py:42`. Leave it empty if there is nothing to add.
+such as `my-project/src/app.py:42`. Leave it empty if there is nothing to add.
 
 If you are unsure or cannot find it, say so plainly. Never guess."""
 

@@ -11,7 +11,7 @@ class WakeTest(unittest.TestCase):
             "H-E-Y Lurker, unde?": "unde?",
             "Hei, lărcăr! Unde facem ștergerea?": "Unde facem ștergerea?",
             "Nu știu, hey lurker, e adevărat?": "e adevărat?",
-            "Hello Lurker, how is signal-swing processing the notifications?": "how is signal-swing processing the notifications?",
+            "Hello Lurker, how is my-project processing the notifications?": "how is my-project processing the notifications?",
             "Salut, Lurker! Ce faci?": "Ce faci?",
             "Bună, lurker, merge?": "merge?",
             "Okay Lurker, explain it.": "explain it.",
