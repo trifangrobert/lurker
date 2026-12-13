@@ -1,0 +1,14 @@
+[project]
+name = "lurker"
+version = "0.0.1"
+description = "A bot that sits in a voice call and answers questions about your code"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = ["pyyaml>=6", "mcp>=2"]
+
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["lurker*"]

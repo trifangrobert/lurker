@@ -1,0 +1,36 @@
+discord:
+  # Ids of the servers lurker answers in. It ignores all others, so nobody else can ask about your code.
+  # lurker prints the id to add here when it starts. Keep the quotes.
+  servers: []
+
+agent:
+  backend: claude-code      # later: codex, ollama
+  model: sonnet
+  effort: low               # low keeps answers quick; raise it for harder questions
+  timeout_s: 120
+
+stt:
+  provider: whisper-mlx
+  model: mlx-community/whisper-large-v3-turbo
+  language: ro              # English still comes out as English; "auto" also works, but is slower
+  # Example of what people say. Whisper then recognizes these names, and a full sentence starting with
+  # "Lurker" stops it from dropping the name. {repos} becomes the names of your repos.
+  hint: "Salut! Hey Lurker, ce face {repos}? Lurker, stop."
+
+tts:
+  provider: kokoro
+  voice: af_bella
+  speed: 1.0
+
+# Repos are added from Discord with "@lurker add repo <path>" and saved in repos.yaml.
+# This is where a bare name like "add repo my-project" is looked up.
+projects_dir: ~/Projects
+
+# Never copied, even when tracked by git. Git-ignored files are always skipped.
+exclude:
+  - ".env*"
+  - "*credentials*"
+  - "*secret*"
+  - "*.pem"
+  - "*.key"
+  - "*.log"

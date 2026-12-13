@@ -1,0 +1,11 @@
+# personal: copy from the .example files
+.env
+config.yaml
+repos.yaml
+.claude/settings.local.json
+
+__pycache__/
+*.egg-info/
+node_modules/
+*.log
+.DS_Store

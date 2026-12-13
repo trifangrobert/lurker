@@ -1,0 +1,13 @@
+name: lurker
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - numpy
+  - pyyaml
+  - mcp>=2          # read-only git and GitHub tools for the agent
+  - pip
+  - pip:
+      - mlx-whisper   # speech to text on the Mac's GPU
+      - kokoro-onnx   # text to speech
+      - -e .
